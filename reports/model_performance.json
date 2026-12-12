@@ -1,0 +1,16 @@
+{
+    "observations": 45876,
+    "mae": 4910.535942186546,
+    "rmse": 6638.76522250345,
+    "mape": 2.4530247380048813,
+    "wape": 2.407408859425156,
+    "bias": 199.41907781301768,
+    "interval_coverage": 76.09425407620543,
+    "average_interval_width": 15246.85325907062,
+    "daily_peak_mae": 4176.9865078125,
+    "daily_peak_rmse": 5240.2249532005,
+    "daily_peak_bias": -1981.1229921874983,
+    "average_peak_time_error": 3.5375,
+    "exact_peak_hour_accuracy": 53.75,
+    "within_one_hour_accuracy": 68.75
+}
